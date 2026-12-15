@@ -46,7 +46,7 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  'I Gede Putu Artha Jaya W - 103082400036',
+                  'Virza Absyar Rasydan - 103082400034',
                   style: TextStyle(color: Colors.blueGrey),
                 ),
               ],
@@ -96,10 +96,7 @@ class HomePage extends StatelessWidget {
                             SizedBox(width: 20),
                           ],
                         ),
-                        Divider(
-                          color: Colors.grey,
-                          thickness: 1,
-                        ),
+                        Divider(color: Colors.grey, thickness: 1),
                       ],
                     ),
                   );
